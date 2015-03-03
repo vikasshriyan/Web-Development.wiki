@@ -10,15 +10,24 @@
     <script src="jquery.js">
     </script>
     <script src="Client.js"></script>
-</head>
-    <body ng-app="DeveloperApp">
-        <div class="container" ng-controller="DeveloperController">
-            <h1>Hello from Index Page</h1><hr />
-            <h2>Form Using NodeJS</h2>
-            <table class="table table-striped">
-                <thead>
-                    <tr>  
-                        <th>
+</head>  
+
+    <body ng-app="DeveloperApp">  
+
+        <div class="container" ng-controller="DeveloperController">  
+
+            <h1>Hello from Index Page</h1><hr />  
+
+            <h2>Form Using NodeJS</h2>  
+
+            <table class="table table-striped">  
+
+                <thead>  
+
+                    <tr>    
+
+                        <th>  
+
                             <input class="form-control" placeholder="First Name" ng-model="developer.firstName" />
                         </th>
                         <th>
