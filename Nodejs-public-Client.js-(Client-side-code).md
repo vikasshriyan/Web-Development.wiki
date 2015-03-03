@@ -1,10 +1,9 @@
-var app = angular.module("DeveloperApp", []);  
-
-app.controller("DeveloperController", function ($scope, $http) {
-    $http.get("/developer")
-    .success(function (response) {
-        $scope.developers = response;
-    });
+    var app = angular.module("DeveloperApp", []);  
+    app.controller("DeveloperController", function ($scope, $http) {  
+      $http.get("/developer")
+        .success(function (response) {
+                $scope.developers = response;
+        });
 
     $scope.remove = function (index) {
         $http.delete("/developer/" + index)
