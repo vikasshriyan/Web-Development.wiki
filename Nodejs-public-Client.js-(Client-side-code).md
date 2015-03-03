@@ -34,6 +34,6 @@
             $scope.developers = response;
         });
     }
-});
+    });
 
 Here is the link to the source code : [Client.js](https://github.com/vikasshriyan/Web-Development/blob/master/Web%20Development/public/Client.js)
