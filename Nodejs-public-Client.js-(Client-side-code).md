@@ -15,10 +15,10 @@
     $scope.add = function (developer) {
         console.log(developer);
         $http.post("/developer", developer)
-   .success(function (response) {
-       $scope.developers = response;
-      });
-    };
+       .success(function (response) {
+           $scope.developers = response;
+          });
+        };
 
     $scope.selectedIndex = null;
     $scope.select = function (index)
