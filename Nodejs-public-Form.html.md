@@ -9,7 +9,8 @@
     <script src="angular.js"></script>
     <script src="jquery.js">
     </script>
-    <script src="Client.js"></script>
+    <script src="Client.js"></script>  
+
 </head>  
 
     <body ng-app="DeveloperApp">  
@@ -68,7 +69,8 @@
                 </tbody>
             </table>
         </div>
-    </body>
+    </body>  
+
 </html>
 
 Here is the link to the source code :[index.html](https://github.com/vikasshriyan/Web-Development/blob/master/Web%20Development/public/index.html)
