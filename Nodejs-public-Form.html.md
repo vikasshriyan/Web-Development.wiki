@@ -14,14 +14,14 @@
             <h2>Form Using NodeJS</h2>
             <table class="table table-striped">
                 <thead>
-                    <tr>
+                    <tr>  
                         <th>
                             <input class="form-control" placeholder="First Name" ng-model="developer.firstName" />
                         </th>
                         <th>
                             <input class="form-control" placeholder="Last Name" ng-model="developer.lastName" />
                         </th>
-                        <th>
+                        <th>  
                             <input class="form-control" placeholder="Specialization" ng-model="developer.specialization" />
                         </th>
                         <th>
@@ -51,7 +51,6 @@
                             <button ng-click="select($index)" class="btn btn-warning pull-right">
                                 <span class="glyphicon glyphicon-pencil"></span>
                             </button>
-
                         </td>
                     </tr>
                 </tbody>
