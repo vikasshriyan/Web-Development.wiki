@@ -1,6 +1,9 @@
-<!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml">
-<head>
+<!DOCTYPE html>  
+
+<html xmlns="http://www.w3.org/1999/xhtml">  
+
+<head>  
+
     <title>NodeJS</title>
     <link rel="stylesheet" href="css/bootstrap.css" />
     <script src="angular.js"></script>
