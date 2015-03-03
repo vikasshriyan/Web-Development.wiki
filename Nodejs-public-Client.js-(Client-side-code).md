@@ -1,5 +1,4 @@
-var app = angular.module("DeveloperApp", []);
-
+var app = angular.module("DeveloperApp", []);  
 
 app.controller("DeveloperController", function ($scope, $http) {
     $http.get("/developer")
