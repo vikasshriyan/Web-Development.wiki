@@ -19,12 +19,11 @@
       });
     };
     $scope.selectedIndex = null;
-    $scope.select = function (index)
-    {
-        $scope.selectedIndex = index;
-        $scope.developer = $scope.developers[index];
-
-    }
+        $scope.select = function (index)
+        {
+            $scope.selectedIndex = index;
+            $scope.developer = $scope.developers[index];
+        }
     $scope.update = function (developer) {
         $http.put("/developer/" + $scope.selectedIndex, developer)
         .success(function (response) {
