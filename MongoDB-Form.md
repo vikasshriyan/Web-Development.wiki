@@ -1,20 +1,20 @@
-<!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml">
-<head>
-    <title>MongoDB</title>
-    <link rel="stylesheet" href="css/bootstrap.css" />
-    <script src="angular.js"></script>
-    <script src="jquery.js">
-    </script>
-    <script src="Client.js"></script>
-</head>
-    <body ng-app="DeveloperApp">
-        <div class="container" ng-controller="DeveloperController">
-            <h2>Form Using MongoDB</h2>
-            <table class="table table-striped">
-                <thead>
-                    <tr>
-                        <th>
+    <!DOCTYPE html>
+    <html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <title>MongoDB</title>
+        <link rel="stylesheet" href="css/bootstrap.css" />
+        <script src="angular.js"></script>
+        <script src="jquery.js">
+        </script>
+        <script src="Client.js"></script>
+    </head>
+        <body ng-app="DeveloperApp">
+            <div class="container" ng-controller="DeveloperController">
+                <h2>Form Using MongoDB</h2>
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>
                             <input class="form-control" placeholder="First Name" ng-model="developer.firstName" />
                         </th>
                         <th>
